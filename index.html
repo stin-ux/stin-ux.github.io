@@ -1,124 +1,140 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <title>STIN Portfolio</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/nav-bar.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://unpkg.com/lenis@1.3.21/dist/lenis.min.js"></script>
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
 
     <!-- Google Font Symbols -->
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&icon_names=arrow_downward,arrow_upward,chevron_right" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&icon_names=arrow_downward,arrow_upward,chevron_right"
+      rel="stylesheet"
+    />
 
-</head>
-
-<body>
+    <title>STIN Portfolio</title>
+  </head>
+  <body>
     <header>
-        <div class="nav-wrapper">
-            <div class="nav-container"></div>
-            
-            <a href="index.html">
-            <img src="imgs/logo.svg" id="logo" alt="STIN Portfolio logo. Sans-serif text and a rainbow gradient bar." width="250" height="48">
-            </a>
-
-            <div class="nav-container">
-            <nav class="nav-column">
-                <a class="button-nav" href="index.html" title="Home">Home</a>
-                <a class="button-nav" href="contact.html" title="Contact">Contact</a>
-                <a class="button-nav" href="index.html#projects" title="Projects">Projects</a>
-            </nav>
-            </div>
+      <div class="nav-wrapper">
+        <div class="nav-container">
+          <a href="index.html">
+            <img
+              src="images/logo.svg"
+              id="logo"
+              alt="STIN Portfolio Logo"
+              width="250"
+              height="48"
+            />
+          </a>
         </div>
+
+        <div class="nav-links">
+          <a class="button-nav active" href="index.html" title="Home">Home</a>
+          <a
+            class="button-nav"
+            href="https://github.com/cda79/"
+            target="_blank"
+            title="Github"
+            >Github</a
+          >
+          <!-- <a class="button-nav" href="contact.html" title="Contact">Contact</a> -->
+        </div>
+      </div>
     </header>
+    <!-- custom pointer -->
+    <div class="pointer" aria-hidden="true"><div id="pointer-color"></div></div>
 
-    <section id="home" class="home-main">
-        <div class="heading-container">
-            <img src="imgs/heading-icon.svg" width="32" height="60" alt="Circle Symbol, Main Header Icon">
-            <h1>Frontend Web Developer</h1>
-        </div>
+    <div id="intro" class="intro">
+      <div class="intro-text-wrapper reveal-down">
+        <h1>
+          <b>STIN</b> is building at the intersection of code, data, and design.
+        </h1>
+        <h2>
+          Bridging full-stack software engineering, data science, and UI/UX to
+          build intelligent, accessible digital products.
+        </h2>
+      </div>
+    </div>
 
-        <div class="default-container">
-            <p><b>STIN</b> does <b>frontend UI/UX development</b> for the <b>digital web</b> with an emphasis on style & branding.</p>
-            <a href="contact.html">
-                Learn More About Me <span class="material-symbols-outlined">chevron_right</span>
-            </a>
-        </div>
+    <div class="divider">
+      <p>Portfolio</p>
+      <div class="line"></div>
+    </div>
 
-        <div class="home-landing">
-            <img src="imgs/landing-img.svg" width="270" height="148" alt="A desktop computer that represents inclusive design.">
-            <a href="#projects" id="project-redirect">View Projects <span class="material-symbols-outlined">arrow_downward</span></a>
-        </div>
-    </section>
-
-    <section id="projects" class="projects-main">
-
-        <div class="projects-wrapper">
-
-        <div class="heading-container" id="project-seperator">
-            <img src="imgs/heading-icon.svg" width="32" height="60" alt="Circle Symbol, Main Header Icon">
-            <h1>Projects</h1>
-        </div>
-        
-        <div class="projects-main-container">
-            <!-- PROJECT 1 -->
-            <div class="default-container">
-                <div class="thumb-title-container">
-                    <img src="imgs/project-icon.svg" width="44" height="44" alt="Looped Square, Gallery Icon">
-                    <div class="heading-container">
-                        <a href="bigpharm.html"><h1>BIG PHARM <span class="material-symbols-outlined">chevron_right</span></h1></a>
-                        <h2>Web Dev & Branding</h2>
-                    </div>
-                </div>
-
-                <div class="thumb-img-container">
-                <a href="bigpharm.html" class="imglink">
-                    <img src="imgs/big-pharm-thumb.png" class="img-thumb" alt="Image redirects to Big Pharm project process page." width="1155" height="738">
-                </a>
-                <div class="text">View Project</div>
-                </div>
-                <p>HTML & CSS, GitHub, Independant</p>
+    <div id="projects" class="projects">
+      <div class="project-wrapper">
+        <!-- 1 -->
+        <div class="project-card">
+          <a href="#">
+            <h2 class="card-title">Broadway Blackout</h2>
+            <h3 class="card-subtitle">Data Visualization Website</h3>
+            <div class="project-card-img">
+              <img
+                src="images/broadway-blackout-thumb.png"
+                alt="Descriptive text"
+              />
             </div>
-
-            <!-- PROJECT 2 -->
-            <div class="default-container">
-                <div class="thumb-title-container">
-                    <img src="imgs/project-icon.svg" loading="lazy" width="44" height="44" alt="Looped Square, Gallery Icon">
-                    <div class="heading-container">
-                        <a href="BroadwayBlackout\index.html"><h1>Broadway Blackout<span class="material-symbols-outlined">chevron_right</span></h1></a>
-                        <h2>Narrative Data</h2>
-                    </div>
-                </div>
-
-                <div class="thumb-img-container">
-                <a href="BroadwayBlackout\index.html" class="imglink">
-                    <img src="imgs/broadway-blackout-thumb.png" loading="lazy" class="img-thumb" alt="Image is clickable but does not redirect." width="1155" height="738">
-                </a>
-                <div class="text">Live Website</div>
-                </div>
-                <p>HTML & CSS, JavaScript, Collaborative</p>
-            </div>
-
-            <!-- PROJECT 3 -->
-            <div class="default-container">
-                <div class="thumb-title-container">
-                    <img src="imgs/project-icon.svg" loading="lazy" width="44" height="44" alt="Looped Square, Gallery Icon">
-                    <div class="heading-container">
-                        <a href="guidelines.html"><h1>Guide Lines<span class="material-symbols-outlined">chevron_right</span></h1></a>
-                        <h2>Crisis App</h2>
-                    </div>
-                </div>
-
-                <div class="thumb-img-container">
-                <a href="guidelines.html" class="imglink">
-                    <img src="imgs/guide-lines-thumb.png" loading="lazy" class="img-thumb" alt="Image is clickable but does not redirect." width="1155" height="738">
-                </a>
-                <div class="text">View Project</div>
-                </div>
-                <p>Figma, Research, Collaborative</p>
-            </div>
+            <p class="card-text">HTML & CSS, GitHub, Team</p>
+          </a>
         </div>
-        </div>
-    </section>
 
-</body>
+        <!-- 2 -->
+        <div class="project-card">
+          <a href="guidelines.html">
+            <h2 class="card-title">GuideLines</h2>
+            <h3 class="card-subtitle">Prototype Crisis App</h3>
+            <div class="project-card-img">
+              <img src="images/guidelines-thumb.png" alt="Descriptive text" />
+            </div>
+            <p class="card-text">HTML & CSS, GitHub, Team</p>
+          </a>
+        </div>
+
+        <!-- 3 -->
+
+        <div class="project-card">
+          <a href="#">
+            <h2 class="card-title">Avik Keytag</h2>
+            <h3 class="card-subtitle">Embedded hardware research</h3>
+            <div class="project-card-img">
+              <img src="images/avik-thumb.png" alt="Descriptive text" />
+            </div>
+            <p class="card-text">HTML & CSS, GitHub, Team</p>
+          </a>
+        </div>
+
+        <!-- 4 -->
+        <div class="project-card">
+          <a href="#">
+            <h2 class="card-title">Drinkommunity</h2>
+            <h3 class="card-subtitle">Social Web Application</h3>
+            <div class="project-card-img">
+              <img
+                src="images/drinkommunity-thumb.png"
+                alt="Descriptive text"
+              />
+            </div>
+            <p class="card-text">Full-Stack React & REST API Proxy</p>
+          </a>
+        </div>
+
+        <!-- 5 -->
+        <div class="project-card">
+          <a href="#">
+            <h2 class="card-title">Board Game</h2>
+            <h3 class="card-subtitle">Graphic Design Illustration</h3>
+            <div class="project-card-img">
+              <img src="images/board-game-thumb.png" alt="Descriptive text" />
+            </div>
+            <p class="card-text">Vector Art, Figma/Adobe</p>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script defer type="module" src="main.js"></script>
+  </body>
 </html>

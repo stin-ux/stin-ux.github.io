@@ -1,90 +1,165 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <title>STIN - Big Pharm</title>        
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://unpkg.com/lenis@1.3.21/dist/lenis.min.js"></script>
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/main.css" />
 
-    <!-- Critical Loads -->
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/nav-bar.css">
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&icon_names=arrow_downward,arrow_upward,chevron_right">
+    <!-- Google Font Symbols -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&icon_names=arrow_downward,arrow_upward,chevron_right"
+      rel="stylesheet"
+    />
 
-</head>
-<body>
+    <title>STIN • GuideLines</title>
+  </head>
+  <body>
     <header>
-        <div class="nav-wrapper" id="head">
-            <div class="nav-container"></div>
-
-            <a href="index.html">
-            <img src="imgs/logo.svg" id="logo" alt="STIN Portfolio logo. Sans-serif text and a rainbow gradient bar." width="250" height="48">
-            </a>
-            
-            <div class="nav-container">
-            <nav class="nav-column">
-                <a class="button-nav" href="index.html" title="Home">Home</a>
-                <a class="button-nav" href="contact.html" title="Contact">Contact</a>
-                <a class="button-nav" href="index.html#projects" title="Projects">Projects</a>
-            </nav>
-            </div>
+      <div class="nav-wrapper">
+        <div class="nav-container">
+          <a href="index.html">
+            <img
+              src="images/logo.svg"
+              id="logo"
+              alt="STIN Portfolio Logo"
+              width="250"
+              height="48"
+            />
+          </a>
         </div>
+
+        <div class="nav-links">
+          <a class="button-nav active" href="index.html" title="Home">Home</a>
+          <a
+            class="button-nav"
+            href="https://github.com/cda79/"
+            target="_blank"
+            title="Github"
+            >Github</a
+          >
+          <!-- <a class="button-nav" href="contact.html" title="Contact">Contact</a> -->
+        </div>
+      </div>
     </header>
 
-    <section id="process" class="process-main">
-    <div class="project-overview-wrapper">
+    <!-- custom pointer -->
+    <div class="pointer" aria-hidden="true"><div id="pointer-color"></div></div>
 
-        <div class="project-overview-container">
-        <div class="project-title-container">
-            <img src="imgs/process/project-head-icon.svg" width="54" height="54" alt="Looped Square, Project Icon">
-            <div class="heading-container">
-                <h1>Guide Lines</h1>
-                <h2>Crisis App Prototype & Design</h2>
+    <div id="overview" class="overview">
+      <div class="overview-wrapper">
+        <h1>Overview • Guide Lines</h1>
+
+        <div class="description-wrapper">
+          <div class="description-column">
+            <h2>Figma UX/UI Design & User Research</h2>
+            <p>
+              In crisis situations like housing insecurity, food insecurity or
+              mental health struggles, people often don't have a plan on where
+              to go for immediate help. Existing services are fragmented and not
+              always easy to find in high stress conditions.
+            </p>
+            <p>
+              Our proposed interactive application provides users with a defined
+              pathway for these emergency situations that will assist them in
+              navigating their situation in a respectful and efficient manner.
+            </p>
+            <a
+              href="https://www.figma.com/proto/esAaJJGQxzRGLBb9O8Yld3/IAT351?page-id=37%3A2&node-id=62-6&p=f&viewport=-2207%2C973%2C0.39&t=346qJQSyPHDoMNGE-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=62%3A5&show-proto-sidebar=1"
+              target="_blank"
+              >View Figma Prototype &#9658;</a
+            >
+            <div class="description-specs">
+              <dl class="grid-2x2">
+                <div class="grid-item">
+                  <dt>Focus</dt>
+                  <dd>UI/UX Prototype</dd>
+                  <dd>User Research</dd>
+                </div>
+                <div class="grid-item">
+                  <dt>Timeline</dt>
+                  <dd>November - December 2026</dd>
+                </div>
+                <div class="grid-item">
+                  <dt>Tools / Tech</dt>
+                  <dd>Figma</dd>
+                  <dd>Adobe Photoshop</dd>
+                </div>
+                <div class="grid-item">
+                  <dt>Scope</dt>
+                  <dd>Team Project</dd>
+                </div>
+              </dl>
             </div>
+            <div class="divider"><div class="line"></div></div>
+            <div class="key-wrapper">
+              <h3>Key Delieverables:</h3>
+              <ul class="key-delieverables">
+                <li>Comprehensive Design Document</li>
+                <li>Interactive Prototype</li>
+              </ul>
+            </div>
+          </div>
+          <div class="description-img">
+            <img src="images/guidelines-thumb.png" alt="Descriptive text" />
+          </div>
         </div>
-    
-        <div class="project-display">
-            <!-- <img src="imgs/process/big-pharm-overview.png" width="985" height="1112" alt="Overview images of each page on the Big Pharm site."> -->
-        <iframe src="imgs\guidelines_document.pdf" width="100%" height="600px" style="border: none;">
-            <p>Your browser does not support iframes. You can <a href="imgs\guidelines_document.pdf">download the PDF here</a>.</p>
-        </iframe>
-            <a href="https://www.figma.com/proto/esAaJJGQxzRGLBb9O8Yld3/IAT351?page-id=37%3A2&node-id=62-6&p=f&viewport=-2207%2C973%2C0.39&t=346qJQSyPHDoMNGE-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=62%3A5&show-proto-sidebar=1" 
-            target="_blank">View Figma Prototype <span class="material-symbols-outlined">chevron_right</span></a>
-        </div>
-        </div>
-
-        <!-- <div class="context-wrapper">
-        <div class="default-container">
-            <h1 id="context">Context</h1>
-            <p>“Big Pharm” was a project that required me to go through the full web development cycle over a four-week timeframe. We had to adhere to strict technical requirements in addition to developing a visual identity and implementing functional code. This included a user-centric design approach, a responsive website that was between 320 and 1280 pixels wide, and a functional purchasing process.</p>
-            <div class="anchor">
-            <a href="#process-start">See Process<span class="material-symbols-outlined">arrow_downward</span></a>
-            </div>
-
-        </div>
-
-        <div class="info-grid">
-            <div class="info-text-container" id="timeline">
-            <h3>Timeline</h3>
-            <p>February - March 2025</p>
-            </div>
-
-            <div class="info-text-container" id="tools">
-            <h3>Tools</h3>
-            <p>Visual Studio Code, Github</p>
-            </div>
-
-            <div class="info-text-container" id="course">
-            <h3>Course</h3>
-            <p>IAT399 - Individual Work</p>
-            </div>
-
-            <div class="info-text-container" id="role">
-            <h3>Role</h3>
-            <p>Web Developer & Designer</p>
-            </div>
-        </div>
-        </div> -->
+      </div>
     </div>
-    </section>
-</body>
+    <div class="divider">
+      <p>DETAILS</p>
+      <div class="line"></div>
+    </div>
+
+    <div class="overview-wrapper" id="process-1">
+      <div class="video-wrapper">
+        <video
+          id="videoInsert"
+          height="1920"
+          width="924"
+          autoplay
+          loop
+          muted
+          playsinline
+        >
+          <source src="guide-lines/map-ui-video.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="process-box-wrapper-1">
+        <div class="process-text">
+          <h2>Map Interface & Progressive Disclosure Details Box</h2>
+          <p>
+            The map interface builds on familiar mental models (like Google
+            Maps) to reassure users with immediate geographical context.
+          </p>
+          <p>
+            Tapping a location triggers a concise details pop-up containing
+            essential decision data (hours, restrictions, drop-in availability)
+            before revealing secondary information, keeping working memory
+            demands low.
+          </p>
+        </div>
+        <div class="process-box-1-img">
+          <img src="guide-lines/details-box.png" />
+        </div>
+      </div>
+    </div>
+
+    <div class="divider">
+      <p>FINAL DESIGN Document</p>
+      <div class="line"></div>
+    </div>
+    <div class="overview-pdf-wrapper">
+      <iframe class="final-document" src="images\pdf\guidelines_document.pdf">
+        <p>
+          Your browser does not support iframes. You can
+          <a href="images\pdf\guidelines_document.pdf">download the PDF here</a
+          >.
+        </p>
+      </iframe>
+    </div>
+    <script defer type="module" src="main.js"></script>
+  </body>
 </html>

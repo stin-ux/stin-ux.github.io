@@ -1,0 +1,97 @@
+:root {
+  --main-gray: #99aca6;
+  --main-blue: #2ca9bc;
+}
+
+.nav-wrapper {
+  display: flex;
+  /* background-color: rgb(124, 124, 197); */
+  height: 3rem;
+  align-items: center;
+  padding: 3rem clamp(1rem, 4vw, 10rem);
+}
+
+.nav-container {
+  display: flex;
+  width: fit-content;
+  height: fit-content;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+#logo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.nav-links {
+  display: flex;
+  width: fit-content;
+  height: fit-content;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  gap: 2rem;
+}
+
+.button-nav {
+  font-family: "Be Vietnam Pro", sans-serif;
+  text-transform: uppercase;
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+  display: inline-block;
+  position: relative;
+  color: var(--main-gray);
+}
+
+.button-nav.active {
+  color: var(--main-blue);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.button-nav::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: var(--main-blue);
+  transform: scaleX(0);
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+.button-nav:hover::after,
+.button-nav:active::after,
+.button-nav:focus::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+.button-nav:visited {
+  text-decoration: none;
+}
+.button-nav:hover,
+.button-nav:active,
+.button-nav:focus {
+  color: var(--main-blue);
+}
+
+@media (max-width: 600px) {
+  .nav-wrapper {
+    flex-direction: column;
+    height: max-content;
+    padding-bottom: 0;
+  }
+  .nav-links {
+    width: fit-content;
+    height: fit-content;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 1rem;
+  }
+}
