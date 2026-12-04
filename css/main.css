@@ -10,6 +10,7 @@
   --main-blue: #2ca9bc;
   --main-gray: #99aca6;
   --main-dark-gray: #7c8381;
+  --main-black: #39584f;
 }
 
 * {
@@ -373,7 +374,7 @@ dt {
 
 dd {
   margin: 0;
-  color: var(--main-dark-gray);
+  color: var(--main-black);
   margin-bottom: 0.25rem;
 }
 
@@ -403,7 +404,7 @@ dd::before {
   margin: 0;
   padding-left: 3rem;
   margin-right: auto;
-  color: var(--main-dark-gray);
+  color: var(--main-black);
 }
 
 li {
