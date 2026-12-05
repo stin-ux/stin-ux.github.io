@@ -264,12 +264,6 @@ body:has(a:hover) #pointer-color {
   gap: clamp(1rem, 4vw, 5rem);
 }
 
-@media screen and (min-width: 750px) {
-  .description-wrapper {
-    flex-direction: row;
-  }
-}
-
 .description-column {
   display: flex;
   flex: 1;
@@ -290,6 +284,8 @@ body:has(a:hover) #pointer-color {
   white-space: nowrap;
   text-align: center;
   font-weight: 500;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
   margin: 1.5rem 0rem;
   transition: color 0.3s ease;
   display: inline-block;
@@ -436,7 +432,7 @@ li {
   overflow: hidden;
 }
 
-#process-1 {
+#process-1-guide-lines {
   display: flex;
   flex-direction: row;
   gap: clamp(1rem, 3rem, 6rem);
@@ -447,7 +443,6 @@ li {
   flex-direction: column;
   justify-content: space-between;
   display: flex;
-  margin-right: 5rem;
 }
 
 .process-text {
@@ -475,6 +470,51 @@ li {
 .process-box-1-img img {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* Fills container completely and crops excess */
+  object-fit: contain;
   display: block;
+}
+
+#process-2-guide-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+  justify-content: center;
+  padding-top: 3rem;
+}
+
+.process-box-wrapper-2 {
+  flex: 1;
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+}
+
+.process-box-wrapper-2 .process-text {
+  padding: 0 clamp(1rem, 4vw, 5rem);
+  padding-bottom: 3rem;
+}
+
+.process-box-2-img {
+  width: 90%;
+  margin-top: auto;
+}
+
+.process-box-2-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+@media screen and (min-width: 800px) {
+  .description-wrapper {
+    flex-direction: row;
+  }
+  .process-box-wrapper-1 {
+    margin-right: 5rem;
+  }
+  #process-2-guide-lines {
+    flex-direction: row;
+    gap: clamp(1rem, 1rem, 3rem);
+  }
 }
