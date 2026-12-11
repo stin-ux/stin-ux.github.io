@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://unpkg.com/lenis@1.3.21/dist/lenis.min.js"></script>
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/main.css" />
+
+    <!-- Google Font Symbols -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&icon_names=arrow_downward,arrow_upward,chevron_right"
+      rel="stylesheet"
+    />
+
+    <title>STIN • AVIK Cafe</title>
+  </head>
+  <body>
+    <header>
+      <div class="nav-wrapper">
+        <div class="nav-container">
+          <a href="index.html">
+            <img
+              src="images/logo.svg"
+              id="logo"
+              alt="STIN Portfolio Logo"
+              width="250"
+              height="48"
+            />
+          </a>
+        </div>
+
+        <div class="nav-links">
+          <a class="button-nav active" href="index.html" title="Home">Home</a>
+          <a
+            class="button-nav"
+            href="https://github.com/cda79/"
+            target="_blank"
+            title="Github"
+            >Github</a
+          >
+          <!-- <a class="button-nav" href="contact.html" title="Contact">Contact</a> -->
+        </div>
+      </div>
+    </header>
+
+    <!-- custom pointer -->
+    <div class="pointer" aria-hidden="true"><div id="pointer-color"></div></div>
+
+    <div id="overview" class="overview">
+      <div class="overview-wrapper">
+        <h1>Overview • AVIK Cafe</h1>
+
+        <div class="description-wrapper">
+          <div class="description-column">
+            <h2>Client UX Research, Product Design & Solution</h2>
+            <p>
+              Working with AVIK Cafe in Vancouver, I explored how real business
+              context, user perspectives, and iterative feedback could shape a
+              practical product solution.
+            </p>
+            <p>
+              Over the course of the project, I combined field interviews and
+              workshops with visual assets, regular pitch decks, and stakeholder
+              feedback along the way. All of these deliverables built toward a
+              final Technical Design Document outlining an RFID merchandise
+              keytag concept complete with mock-ups and material specs.
+            </p>
+            <!-- <a
+              href="https://www.figma.com/proto/esAaJJGQxzRGLBb9O8Yld3/IAT351?page-id=37%3A2&node-id=62-6&p=f&viewport=-2207%2C973%2C0.39&t=346qJQSyPHDoMNGE-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=62%3A5&show-proto-sidebar=1"
+              target="_blank"
+              >View Figma Prototype &#9658;</a
+            > -->
+            <p>-</p>
+            <div class="description-specs">
+              <dl class="grid-2x2">
+                <div class="grid-item">
+                  <dt>Focus</dt>
+                  <dd>Product Design</dd>
+                  <dd>Ethnography & User Research</dd>
+                  <dd>Pitch Decks & Visuals</dd>
+                </div>
+                <div class="grid-item">
+                  <dt>Timeline</dt>
+                  <dd>September - December 2025</dd>
+                </div>
+                <div class="grid-item">
+                  <dt>Tools / Tech</dt>
+                  <dd>Figma</dd>
+                  <dd>Adobe Photoshop</dd>
+                  <dd>Field Interviews</dd>
+                </div>
+                <div class="grid-item">
+                  <dt>Scope</dt>
+                  <dd>Team Project</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="divider"><div class="line"></div></div>
+            <div class="key-wrapper">
+              <h3>Key Delieverables:</h3>
+              <ul class="key-delieverables">
+                <li>Technical Design Document</li>
+                <li>User Research & Workshops</li>
+                <li>Pitch Decks & Visual Assets</li>
+              </ul>
+            </div>
+          </div>
+          <div class="description-img">
+            <img
+              src="avik-cafe/avik_cafe_overview.png"
+              alt="Descriptive text"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="divider">
+      <p>DETAILS</p>
+      <div class="line"></div>
+    </div>
+
+    <!-- <div class="overview-wrapper" id="process-1-guide-lines">
+      <div class="video-wrapper">
+        <video
+          id="videoInsert"
+          height="1920"
+          width="924"
+          autoplay
+          loop
+          muted
+          playsinline
+        >
+          <source src="guide-lines/map-ui-video.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="process-box-wrapper-1">
+        <div class="process-text">
+          <h2>Map Interface & Progressive Disclosure Details Box</h2>
+          <p>
+            The map interface builds on familiar mental models (like Google
+            Maps) to reassure users with immediate geographical context.
+          </p>
+          <p>
+            Tapping a location triggers a concise details pop-up containing
+            essential decision data (hours, restrictions, drop-in availability)
+            before revealing secondary information, keeping working memory
+            demands low.
+          </p>
+        </div>
+        <div class="process-box-1-img">
+          <img src="guide-lines/details-box.png" />
+        </div>
+      </div>
+    </div>
+
+    <div class="overview-wrapper" id="process-2-guide-lines">
+      <div class="process-box-wrapper-2">
+        <div class="process-text">
+          <h2>Color-Coded Immediate Help Dashboard</h2>
+          <p>
+            To bypass reading barriers and high-stress cognitive fatigue, the
+            home dashboard uses distinct, color-coded categories (Mental Health,
+            Housing, Food Security).
+          </p>
+          <p>
+            This utilizes pre-conscious visual processing so users can identify
+            pathways instantly, benefiting newcomers and those with lower
+            English comprehension.
+          </p>
+        </div>
+        <div class="process-box-2-img">
+          <img src="guide-lines/color-coded-categories.png" />
+        </div>
+      </div>
+      <div class="process-box-wrapper-2">
+        <div class="process-text">
+          <h2>External Cognition & Recent Hotlines</h2>
+          <p>
+            Designed around the principles of external cognition, the app
+            surfaces "Recently Called Numbers" right on the homepage.
+          </p>
+          <p>
+            This removes the pressure of memorizing numbers or navigating
+            multi-step phone directories during active crisis management.
+          </p>
+        </div>
+        <div class="process-box-2-img">
+          <img src="guide-lines/external-cognition.png" />
+        </div>
+      </div>
+    </div>
+
+    <div class="divider">
+      <p>TECHNICAL DOCUMENTATION</p>
+      <div class="line"></div>
+    </div>
+    <div class="overview-pdf-wrapper">
+      <iframe class="final-document" src="images\pdf\guidelines_document.pdf">
+        <p>
+          Your browser does not support iframes. You can
+          <a href="images\pdf\guidelines_document.pdf">download the PDF here</a
+          >.
+        </p>
+      </iframe>
+    </div> -->
+    <script defer type="module" src="main.js"></script>
+  </body>
+</html>
