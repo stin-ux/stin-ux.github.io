@@ -9,6 +9,7 @@
 :root {
   --main-blue: #2ca9bc;
   --main-gray: #99aca6;
+  --main-light-gray: #b9ccca;
   --main-dark-gray: #7c8381;
   --main-black: #39584f;
 }
@@ -279,12 +280,11 @@ body:has(a:hover) #pointer-color {
 
 .description-column a {
   text-decoration: none;
-  display: flex;
   width: min-content;
   white-space: nowrap;
   text-align: center;
   font-weight: 500;
-  font-size: 1.25rem;
+  font-size: 1rem;
   letter-spacing: -0.02em;
   margin: 1.5rem 0rem;
   transition: color 0.3s ease;
